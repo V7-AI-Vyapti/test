@@ -1,0 +1,53 @@
+[
+    {
+        "entity_name": "student",
+        "description": null,
+        "fields": [
+            {
+                "field_name": "student_id",
+                "field_data_type": "AutoPK",
+                "attributes": {}
+            },
+            {
+                "field_name": "enrollmentDate",
+                "field_data_type": "CharacterString",
+                "attributes": {}
+            },
+            {
+                "field_name": "email",
+                "field_data_type": "CharacterString",
+                "attributes": {}
+            },
+            {
+                "field_name": "dateOfBirth",
+                "field_data_type": "CharacterString",
+                "attributes": {}
+            },
+            {
+                "field_name": "lastName",
+                "field_data_type": "CharacterString",
+                "attributes": {}
+            },
+            {
+                "field_name": "firstName",
+                "field_data_type": "CharacterString",
+                "attributes": {}
+            },
+            {
+                "field_name": "studentId",
+                "field_data_type": "Integer",
+                "attributes": {}
+            },
+            {
+                "field_name": "metadata",
+                "field_data_type": "JSON",
+                "attributes": {}
+            },
+            {
+                "field_name": "isActive",
+                "field_data_type": "Boolean",
+                "attributes": {}
+            }
+        ]
+    }
+]
